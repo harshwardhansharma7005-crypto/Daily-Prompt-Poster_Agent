@@ -1,14 +1,6 @@
 {
   "used_prompts": [
-    "prod_1",
-    "write_1",
-    "career_1",
-    "biz_1",
-    "code_1",
-    "create_1",
-    "study_1",
-    "safe_1",
-    "budget_1"
+    "code_1"
   ],
-  "last_category": "Budgeting"
+  "last_category": "Coding"
 }
