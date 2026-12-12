@@ -1,7 +1,8 @@
 {
   "used_prompts": [
     "code_1",
-    "prod_1"
+    "prod_1",
+    "biz_1"
   ],
-  "last_category": "Productivity"
+  "last_category": "Business"
 }
