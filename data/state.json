@@ -1,6 +1,7 @@
 {
   "used_prompts": [
-    "budget_1"
+    "budget_1",
+    "code_1"
   ],
-  "last_category": "Budgeting"
+  "last_category": "Coding"
 }
